@@ -1,0 +1,2 @@
+# Amiimu
+Kampala's #1 Gaming Store Your #1 Gaming Hub in Kampala PS5, Xbox, Accessories and Repairs. We bring the ultimate gaming experience right to your doorstep with premium consoles, games, and expert repair services.
